@@ -26,6 +26,20 @@ Reconciliation services can be more sophisticated and often quicker than using t
 
 There are a few services where you can find an OpenRefine Reconciliation option available. For example Wikidata has a reconciliation service at [https://wikidata.reconci.link/](https://wikidata.reconci.link/).
 
+:::::::::::::::::::::::::::::::::::::::::  callout
+
+## Remove active filters and facets before reconciling
+
+Before starting reconciliation, make sure you remove any active filters or facets left over from the previous episode (click `Remove All` at the top of the left-hand `Facet / Filter` panel, or close each filter/facet box). Reconciliation only runs on the currently displayed rows, so leaving a filter active will skip the rest of the dataset.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+::: instructor
+
+Remind learners to check the row count at the top of the data table and clear any filters or facets still active from [Filtering, Excluding, and Sorting](05-filter-exclude-sort.md) so that reconciliation runs across the full dataset.
+
+::::::::::::::
+
 ## Reconcile scientific names with the Encyclopedia of Life (EOL)
 
 We can use the [Encyclopedia of Life](https://eol.org/) Reconciliation service to find the taxonomic matches to the names in the dataset.
